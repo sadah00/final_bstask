@@ -284,19 +284,21 @@
     <section id="contact" class="py-5">
         <div class="container w-50">
             <h2 class="mb-4 text-center">Get in Touch</h2>
-            <form>
+            <form action="https://api.web3forms.com/submit" method="POST">
                 <div class="mb-3">
                     <label class="form-label">Name</label>
-                    <input type="text" class="form-control" />
+                    <input type="hidden" name="access_key" value="fde6711b-e2ca-46a5-b802-62ad694f6dac">
+                    <input type="text" name="name" required class="form-control" />
                 </div>
                 <div class="mb-3">
                     <label class="form-label">Email</label>
-                    <input type="email" class="form-control" />
+                    <input type="email" name="email" required class="form-control" />
                 </div>
                 <div class="mb-3">
                     <label class="form-label">Message</label>
-                    <textarea class="form-control" rows="4"></textarea>
+                    <textarea name="message" class="form-control" rows="4"></textarea>
                 </div>
+                <input type="hidden" name="redirect" value="https://web3forms.com/success">
                 <button type="submit" class="btn btn-primary">Send</button>
             </form>
         </div>
